@@ -1,0 +1,92 @@
+body{
+          background-image: url("download.jpg");
+           background-repeat:no-repeat;
+            background-attachment: fixed;
+            background-position:center ;
+            background-size:cover;
+}
+h1{
+    font-family: "Croissant one",sans-serif;
+    font-size: 60px;
+  text-align: center;
+
+}
+.todo-container{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input-row{
+    gap:10px;
+    display:flex;
+}
+#todo-input {
+  width: 300px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#add-btn {
+  padding: 10px 16px;
+  font-size: 16px;
+  border-radius: 4px;
+}
+#tasks {
+  list-style: none;
+  padding: 0;
+}
+
+#tasks li {
+  background-color: #fff8b0;
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 4px;
+  box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  width: 250px;
+}
+#todo-hint{
+    font-family:"Dancing Script",sans-serif;
+    width: 350px;        
+  text-align: left;
+  font-size: 25px;
+  color:#000000;
+  margin: 0 0 20px 20px;
+  background-color: #9DC79F;
+}
+#tasks input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #e8a0a0;  /* matches your pink checkered theme */
+  cursor: pointer;
+}
+#tasks li {
+  position: relative;
+}
+#tasks li::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 40px;
+  height: 16px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(0,0,0,0.1);
+}
+.fa-github{
+position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 28px;
+  color: #333;
+  text-decoration: none;
+  z-index: 10;
+}
+
+.fa-github:hover {
+  color: #6e5494; /* a GitHub-purple tint on hover */
+}
